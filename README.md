@@ -1,5 +1,7 @@
 # a2a-tenant-gateway
 
+<img width="1417" height="753" alt="excalidraw_overview" src="https://github.com/user-attachments/assets/30090af8-bc89-43ed-9039-4c9b181de045" />
+
 A minimal orchestrator that demonstrates:
 
 - **Cross-process A2A**: orchestrator (`:8000`), docs agent (`:8001`) and calculator agent (`:8002`) over JSON-RPC 2.0.

@@ -1,0 +1,11 @@
+tenants:
+  tenant_a:
+    name: "Acme Corp"
+    api_key: "key-acme-xxx"
+    allowed_agents: ["docs", "calculator"]
+    max_tier: "large"
+  tenant_b:
+    name: "Beta Inc"
+    api_key: "key-beta-yyy"
+    allowed_agents: ["docs"]
+    max_tier: "small"
